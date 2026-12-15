@@ -1,0 +1,22 @@
+{
+ "readout": "instant",
+ "model": "Qwen/Qwen3-8B",
+ "notation": "cartesian",
+ "n": 200,
+ "layers": [
+  4,
+  8,
+  12,
+  16,
+  20,
+  24,
+  28,
+  32
+ ],
+ "alphas": [
+  0.5,
+  1.0,
+  2.0,
+  4.0
+ ]
+}

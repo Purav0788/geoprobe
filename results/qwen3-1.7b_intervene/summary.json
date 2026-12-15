@@ -1,0 +1,15 @@
+{
+ "model": "Qwen/Qwen3-1.7B",
+ "notation": "cartesian",
+ "layer": 17,
+ "n_test": 300,
+ "baseline_accuracy": 0.5066666666666667,
+ "live_vs_saved_cosine_min": 0.9997795224189758,
+ "spread": {
+  "inside": 0.583392858505249,
+  "dist_to_center": 0.5113327503204346,
+  "margin": 0.5520208477973938,
+  "random": 0.5520208477973938
+ },
+ "activation_norm": 237.27427673339844
+}

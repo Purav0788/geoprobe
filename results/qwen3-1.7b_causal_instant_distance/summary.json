@@ -1,0 +1,51 @@
+{
+ "readout": "instant",
+ "model": "Qwen/Qwen3-1.7B",
+ "notation": "cartesian",
+ "n": 200,
+ "n_fit": 600,
+ "experiments": [
+  "distance"
+ ],
+ "sites": {
+  "p1.x": "0",
+  "p1.y": "7",
+  "p1": ")",
+  "r": "6",
+  "p2.x": "7",
+  "p2.y": "4",
+  "p2": ")",
+  "?": "?",
+  "problem_end": "{}.",
+  "t0": "<|im_end|>",
+  "t1": "\\n",
+  "t2": "<|im_start|>",
+  "t3": "assistant",
+  "t4": "\\n",
+  "t5": "<think>",
+  "t6": "\\n\\n",
+  "t7": "</think>",
+  "t8": "\\n\\n",
+  "t9": "\\\\",
+  "t10": "boxed",
+  "t11": "{"
+ },
+ "prompt_end": "t4",
+ "alphas": [
+  0.5,
+  1.0,
+  2.0,
+  4.0
+ ],
+ "distance_layers": [
+  8,
+  12,
+  16,
+  20
+ ],
+ "score_gap": 1.9054083824157715,
+ "distance_text_edits": {
+  "radius +2": 0.1137918010354042,
+  "radius -2": -0.18566876649856567
+ }
+}

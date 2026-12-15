@@ -1,0 +1,10 @@
+{
+ "model": "Qwen/Qwen3-1.7B",
+ "notation": "cartesian",
+ "layer": 17,
+ "n": 60,
+ "gap_size": 7.657298564910889,
+ "activation_norm": 237.27427673339844,
+ "live_vs_saved_cosine_min": 0.9997943639755249,
+ "baseline_accuracy": 0.8666666666666667
+}

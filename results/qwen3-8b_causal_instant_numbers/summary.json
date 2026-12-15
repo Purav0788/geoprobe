@@ -1,0 +1,72 @@
+{
+ "readout": "instant",
+ "model": "Qwen/Qwen3-8B",
+ "notation": "cartesian",
+ "n": 200,
+ "n_fit": 600,
+ "experiments": [
+  "numbers"
+ ],
+ "sites": {
+  "p1.x": "0",
+  "p1.y": "7",
+  "p1": ")",
+  "r": "6",
+  "p2.x": "7",
+  "p2.y": "4",
+  "p2": ")",
+  "?": "?",
+  "problem_end": "{}.",
+  "t0": "<|im_end|>",
+  "t1": "\\n",
+  "t2": "<|im_start|>",
+  "t3": "assistant",
+  "t4": "\\n",
+  "t5": "<think>",
+  "t6": "\\n\\n",
+  "t7": "</think>",
+  "t8": "\\n\\n",
+  "t9": "\\\\",
+  "t10": "boxed",
+  "t11": "{"
+ },
+ "prompt_end": "t4",
+ "alphas": [
+  0.5,
+  1.0,
+  2.0,
+  4.0
+ ],
+ "numbers_layers": [
+  2,
+  4,
+  6,
+  8,
+  12,
+  16,
+  20
+ ],
+ "score_gap": 5.3205885887146,
+ "number_text_edits": {
+  "p1.x": {
+   "mean_abs_change": 1.2354580163955688,
+   "corr_with_geometry": 0.09787722707939531
+  },
+  "p1.y": {
+   "mean_abs_change": 1.0969475507736206,
+   "corr_with_geometry": 0.14974164445725363
+  },
+  "r": {
+   "mean_abs_change": 1.434952735900879,
+   "corr_with_geometry": 0.5499993243846654
+  },
+  "p2.x": {
+   "mean_abs_change": 1.0152322053909302,
+   "corr_with_geometry": 0.22384889246593456
+  },
+  "p2.y": {
+   "mean_abs_change": 0.9207172393798828,
+   "corr_with_geometry": 0.21049418698563765
+  }
+ }
+}
